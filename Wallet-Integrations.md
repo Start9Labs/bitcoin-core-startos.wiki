@@ -1,4 +1,5 @@
-<h2>Contents<h2>
+**Contents**
+---
 
 - [BitBoxApp](#bitboxapp)
 - [Blockstream Green](#blockstream-green)
