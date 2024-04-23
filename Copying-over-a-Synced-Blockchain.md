@@ -1,6 +1,8 @@
 If you already have a synced Bitcoin blockchain, and would like to skip IBD on another node, follow this guide.
 
-This is an advanced feature and should be used with caution. Start9 is not responsible for any damage you might cause through SSH access.
+:warning: This is an advanced feature and should be used with caution. Start9 is not responsible for any damage you might cause through SSH access.
+
+## Instructions
 
 1.  In this guide, we will refer to your synced node as `synced.local` and your unsynced node as `unsynced.local`. Simply replace these URLs with your own.
 
