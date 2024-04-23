@@ -1,3 +1,16 @@
+**Contents**
+
+- [BitBoxApp](#bitboxapp)
+- [Blockstream Green](#blockstream-green)
+- [Blue Wallet](#blue-wallet)
+- [Electrum](#electrum)
+- [Fully Noded](#fully-noded)
+- [Nunchuck](#nunchuck)
+- [Sparrow](#sparrow)
+- [Specter](#specter)
+- [Trezor Suite](#trezor-suite)
+
+
 # BitBoxApp
 
 This guide is adapted from <a href="https://shiftcrypto.support/help/en-us/14-privacy/29-how-to-connect-the-bitboxapp-to-my-own-full-node" target="_blank">Shiftcrypto</a>.
@@ -100,7 +113,7 @@ Completing this guide will _add_ your StartOS Electrum Server (electrs) to the l
 1. That's it! You will be prompted to create a wallet if this is your first time. You can check your connection by clicking the orb in the bottom right, which should be blue in color. If your server settings persist, you are connected.
 
 
-# FullyNoded
+# Fully Noded
 
 **Available For**
 
