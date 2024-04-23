@@ -1,5 +1,3 @@
-# Copying over a Synced Blockchain
-
 If you already have a synced Bitcoin blockchain, and would like to skip IBD on another node, follow this guide.
 
 ```admonish warning
