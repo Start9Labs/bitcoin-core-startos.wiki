@@ -143,8 +143,8 @@ Completing this guide will _add_ your StartOS Electrum Server (electrs) to the l
 
 **Instructions**
 
-- [Mobile](#mobile)
-- [Desktop](#desktop)
+- [Mobile](#nunchuck-mobile)
+- [Desktop](#nunchuck-desktop)
 
 ## Nunchuck Mobile
 
@@ -233,8 +233,8 @@ Completing this guide will _add_ your StartOS Electrum Server (electrs) to the l
 
 **Instructions**
 
-- [Using Specter on StartOS](#specter-on-startos)
-- [Using Specter Desktop App](#specter-desktop)
+- [Specter on StartOS](#specter-on-startos)
+- [Specter Desktop](#specter-desktop)
 
 ## Specter on StartOS
 
@@ -245,6 +245,7 @@ Completing this guide will _add_ your StartOS Electrum Server (electrs) to the l
 ## Specter Desktop
 
 @TODO
+
 
 # Trezor Suite
 
