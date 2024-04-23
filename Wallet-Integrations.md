@@ -2,7 +2,7 @@
 
 This guide is adapted from <a href="https://shiftcrypto.support/help/en-us/14-privacy/29-how-to-connect-the-bitboxapp-to-my-own-full-node" target="_blank">Shiftcrypto</a>.
 
-**Available For**
+##Available For##
 
 - Android
 - Linux
