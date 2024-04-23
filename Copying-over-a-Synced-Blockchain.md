@@ -76,3 +76,5 @@ This is an advanced feature and should be used with caution. Start9 is not respo
     - configure and start Bitcoin for the first time. You should see it begin at 99%+ pre-synced!
 
     - Delete the `temp.key` SSH key we added above.
+
+### Test
