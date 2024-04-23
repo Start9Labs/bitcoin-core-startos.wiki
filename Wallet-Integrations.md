@@ -11,7 +11,7 @@ This guide is adapted from <a href="https://shiftcrypto.support/help/en-us/14-pr
 
 **Instructions**
 
-1. Ensure you are [running Tor on your device](../../../../user-manual/connecting.md#running-tor-on-your-phonelaptop).
+1. Ensure you are [running Tor on your device](https://docs.start9.com/user-manual/connecting.md#running-tor-on-your-phonelaptop).
 
 1. In the BitBoxApp sidebar, select `Settings > Enable tor proxy`.
 
@@ -64,7 +64,7 @@ Blue Wallet on Mac cannot use Tor and is therefore not supported by StartOS.
 
 **Instructions**
 
-1. Ensure you are [running Tor on your device](../../../../user-manual/connecting.md#running-tor-on-your-phonelaptop).
+1. Ensure you are [running Tor on your device](https://docs.start9.com/user-manual/connecting.md#running-tor-on-your-phonelaptop).
 
 1. In Blue Wallet, go to the settings menu and click "Network".
 
@@ -89,7 +89,7 @@ Completing this guide will _add_ your StartOS Electrum Server (electrs) to the l
 
 **Instructions**
 
-1. Ensure you are [running Tor on your device](../../../../user-manual/connecting.md#running-tor-on-your-phonelaptop).
+1. Ensure you are [running Tor on your device](https://docs.start9.com/user-manual/connecting.md#running-tor-on-your-phonelaptop).
 
 1. Open Electrum and go to `Tools > Network` or, if you are running for the first time, choose "Select server manually," and click "Next".
 
@@ -135,7 +135,7 @@ Completing this guide will _add_ your StartOS Electrum Server (electrs) to the l
 
 ## Nunchuck Mobile
 
-1. Ensure you are [running Tor on your device](../../../../user-manual/connecting.md#running-tor-on-your-phonelaptop).
+1. Ensure you are [running Tor on your device](https://docs.start9.com/user-manual/connecting.md#running-tor-on-your-phonelaptop).
 
 1. If using Android/Graphene, add Nunchuck to the list of VPN apps in Orbot.
 
@@ -147,7 +147,7 @@ Completing this guide will _add_ your StartOS Electrum Server (electrs) to the l
 
 ## Nunchuck Desktop
 
-1. Ensure you are [running Tor on your device](../../../../user-manual/connecting.md#running-tor-on-your-phonelaptop).
+1. Ensure you are [running Tor on your device](https://docs.start9.com/user-manual/connecting.md#running-tor-on-your-phonelaptop).
 
 1. Open Nunchuck and go to `Profile (bottom left) > Settings > Network Settings`.
 
@@ -180,7 +180,7 @@ Completing this guide will _add_ your StartOS Electrum Server (electrs) to the l
 
 ## Sparrow Desktop
 
-1. If you plan to connect remotely over Tor, ensure you are [running Tor on your device](../../../../user-manual/connecting.md#running-tor-on-your-phonelaptop). If connecting locally, you can skip this step.
+1. If you plan to connect remotely over Tor, ensure you are [running Tor on your device](https://docs.start9.com/user-manual/connecting.md#running-tor-on-your-phonelaptop). If connecting locally, you can skip this step.
 
 1. If this is your first time using Sparrow, you will be guided to a screen to configure your Bitcoin server. Otherwise, you can find the server setup in `File > Preferences > Server > Configure Server`.
 
