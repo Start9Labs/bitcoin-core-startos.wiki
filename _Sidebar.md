@@ -1,5 +1,0 @@
-- [Copying over a Synced Blokchain](./copying-over-a-synced-blockchain)
-- [Wallet Integrations](./wallet-integrations)
-  - [BitBoxApp](./wallet-integration)
-  - [Blockstream Green](./wallet-integration)
-  - [Blue Wallet](./wallet-integration)
