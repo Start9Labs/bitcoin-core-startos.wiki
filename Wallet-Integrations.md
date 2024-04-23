@@ -1,7 +1,5 @@
 **Contents**
 
----
-
 - [BitBoxApp](#bitboxapp)
 - [Blockstream Green](#blockstream-green)
 - [Blue Wallet](#blue-wallet)
