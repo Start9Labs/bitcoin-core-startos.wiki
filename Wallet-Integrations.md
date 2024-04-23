@@ -2,14 +2,14 @@
 
 This guide is adapted from <a href="https://shiftcrypto.support/help/en-us/14-privacy/29-how-to-connect-the-bitboxapp-to-my-own-full-node" target="_blank">Shiftcrypto</a>.
 
-## Available For
+**Available For**
 
 - Android
 - Linux
 - macOS
 - Windows
 
-## Instructions
+**Instructions**
 
 1. Ensure you are [running Tor on your device](../../../../user-manual/connecting.md#running-tor-on-your-phonelaptop).
 
@@ -31,7 +31,7 @@ This guide is adapted from <a href="https://shiftcrypto.support/help/en-us/14-pr
 
 # Blockstream Green
 
-## Available For
+**Available For**
 
 - Android
 - iOS
@@ -39,7 +39,7 @@ This guide is adapted from <a href="https://shiftcrypto.support/help/en-us/14-pr
 - macOS
 - Windows
 
-## Instructions
+**Instructions**
 
 1. In Green, click the hamburger menu, then `App Settings` (at the bottom).
 
