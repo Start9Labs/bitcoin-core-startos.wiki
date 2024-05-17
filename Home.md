@@ -1,4 +1,4 @@
-# Welcome to the bitcoind-startos wiki!
+# Welcome to the StartOS Bitcoin wiki!
 
 ### Contents
 * [Copying Over a Synced Blockchain](Copying-over-a-Synced-Blockchain)
